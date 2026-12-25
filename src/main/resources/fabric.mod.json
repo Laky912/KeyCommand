@@ -1,11 +1,20 @@
 {
   "schemaVersion": 1,
-  "id": "keycommand",
+  "id": "attackkey",
   "version": "${version}",
-  "name": "KeyCommand",
-  "description": "Configura teclas para ejecutar comandos de chat.",
+  "name": "Attack Key",
+  "description": "Ajusta el alcance de interacción con entidades a 3,7 bloques.",
   "authors": ["Laky"],
-  "environment": "client",
-  "entrypoints": { "client": ["dev.laky.keycommand.KeyCommandClient"] },
-  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.laky.attackkey.AttackKey"]
+  },
+  "mixins": [
+    "attackkey.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
 }
