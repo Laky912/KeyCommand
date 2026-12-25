@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.laky.attackkey.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerReachMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
