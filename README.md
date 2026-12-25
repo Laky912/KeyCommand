@@ -1,17 +1,32 @@
-# KeyCommand
+# Attack Key
 
-Mod cliente para Minecraft **1.21.4** con **Fabric**. Permite guardar comandos y ejecutarlos con teclas asignadas.
+Mod Fabric ligero que ajusta el alcance de interacción con entidades a **3,7 bloques**.
 
-## Uso
+## Compatibilidad
 
-- La tecla predeterminada del menú es **Ñ** (en el mapa GLFW/US corresponde a `;`).
-- Al primer inicio se crean estos ejemplos: **G → `/warp end`** y **H → `/warp nether`**.
-- Abre el menú, escribe un comando y pulsa **Añadir**. Después pulsa **Sin tecla** y presiona la tecla que quieras asignar.
-- Los binds se guardan en `config/keycommand.txt`.
-- Para borrar una asignación, pulsa **X**. Pulsa Escape para cerrar el menú.
+- Minecraft Java **1.21.11**
+- Fabric Loader **0.18.4 o superior**
+- Java **21 o superior**
+- No necesita Fabric API.
 
-Los comandos se envían como comandos normales del jugador. El servidor debe reconocerlos y tu cuenta debe tener los permisos necesarios.
+## Instalación
+
+1. Instala Fabric Loader para Minecraft 1.21.11.
+2. Coloca `attack-key-1.0.0.jar` en la carpeta `.minecraft/mods`.
+3. En multijugador, instala el mismo mod también en el servidor.
+
+En un mundo individual, basta con instalarlo en el cliente: el mod se carga también en el servidor integrado.
+
+**Importante:** para que los golpes a más distancia sean aceptados en multijugador, el servidor debe tener Attack Key instalado. Un mod solo de cliente no puede cambiar las comprobaciones que realiza un servidor sin modificar.
 
 ## Compilar
 
-Requiere **Java 21** y Gradle. Ejecuta `gradle build`; el JAR se genera en `build/libs/`.
+Necesitas JDK 21 y Gradle 9.2.1 o superior:
+
+```bash
+gradle clean build
+```
+
+El JAR se genera en `build/libs/attack-key-1.0.0.jar`.
+
+También hay una GitHub Action que compila el mod automáticamente al actualizar la rama `attack-key`. El JAR se publica como artefacto de la ejecución.
